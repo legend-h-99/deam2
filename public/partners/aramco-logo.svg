@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160" role="img" aria-label="Aramco logo">
+  <rect width="320" height="160" rx="24" fill="#ffffff"/>
+  <path d="M160 24 L191 70 L246 80 L203 116 L211 138 L160 112 L109 138 L117 116 L74 80 L129 70 Z" fill="#00a3a1" opacity="0.2"/>
+  <path d="M160 42 L182 76 L222 84 L190 108 L196 126 L160 108 L124 126 L130 108 L98 84 L138 76 Z" fill="#00a3a1"/>
+  <text x="160" y="148" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="800" fill="#006c67">Aramco</text>
+</svg>

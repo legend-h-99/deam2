@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160" role="img" aria-label="stc logo">
+  <rect width="320" height="160" rx="24" fill="#ffffff"/>
+  <circle cx="80" cy="80" r="44" fill="#4f1787" opacity="0.12"/>
+  <text x="160" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="800" fill="#4f1787">stc</text>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160" role="img" aria-label="Mobily logo">
+  <rect width="320" height="160" rx="24" fill="#ffffff"/>
+  <circle cx="84" cy="78" r="36" fill="#95c11f"/>
+  <circle cx="110" cy="58" r="16" fill="#00a3ad"/>
+  <circle cx="60" cy="103" r="12" fill="#00a3ad"/>
+  <text x="196" y="96" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="46" font-weight="800" fill="#00a3ad">Mobily</text>
+</svg>

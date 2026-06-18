@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160" role="img" aria-label="Al Rajhi Bank logo">
+  <rect width="320" height="160" rx="24" fill="#ffffff"/>
+  <rect x="58" y="34" width="68" height="68" rx="16" fill="#103d7a"/>
+  <path d="M75 84 L92 54 L109 84 Z" fill="#ffffff"/>
+  <text x="188" y="76" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="800" fill="#103d7a">Al Rajhi</text>
+  <text x="188" y="111" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="28" font-weight="700" fill="#103d7a">Bank</text>
+</svg>

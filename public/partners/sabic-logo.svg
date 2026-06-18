@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="160" viewBox="0 0 320 160" role="img" aria-label="SABIC logo">
+  <rect width="320" height="160" rx="24" fill="#ffffff"/>
+  <path d="M54 98 C88 40, 137 42, 170 76 C195 101, 229 108, 266 61" fill="none" stroke="#007a3d" stroke-width="16" stroke-linecap="round"/>
+  <text x="160" y="119" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="40" font-weight="800" fill="#005f61">SABIC</text>
+</svg>
