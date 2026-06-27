@@ -1,5 +1,6 @@
 import React, { useEffect, useState } from "react";
 import { createRoot } from "react-dom/client";
+import { Direction } from "radix-ui";
 import {
   ArrowLeft,
   BookOpen,
@@ -66,7 +67,6 @@ const nav = [
   ["برامجنا", "programs"],
   ["الحوكمة", "governance"],
   ["المركز الإعلامي", "media"],
-  ["شراكات", "partners"],
   ["تواصل معنا", "contact"],
 ];
 
@@ -195,28 +195,6 @@ const news = [
   ["مبادرة معا نحو طفولتهم", "05 مايو 2026", "أطلقت الجمعية مبادرة توعوية لحماية الطفل ورفع مستوى الوعي المجتمعي."],
 ];
 
-const companies = [
-  ["stc", "/partners/stc-logo.svg", "مساندة رقمية واتصالات", "stc-logo.svg"],
-  ["SABIC", "/partners/sabic-logo.svg", "برامج مسؤولية اجتماعية", "sabic-logo.svg"],
-  ["Aramco", "/partners/aramco-logo.svg", "مبادرات مجتمعية", "aramco-logo.svg"],
-  ["Al Rajhi Bank", "/partners/alrajhi-bank-logo.svg", "تمكين مالي مجتمعي", "alrajhi-bank-logo.svg"],
-  ["Mobily", "/partners/mobily-logo.svg", "دعم تقني وتوعوي", "mobily-logo.svg"],
-];
-
-const linkedPlatforms = [
-  ["المركز الوطني لتنمية القطاع غير الربحي", "/nc-nonprofit.png", "جهة تنظيمية وإشرافية للقطاع غير الربحي في المملكة.", "مرجعية تنظيمية"],
-  ["منصة إحسان", "/ehsan.jpeg", "منصة وطنية مرتبطة بالعمل الخيري والتكاملات المجتمعية.", "تكامل وطني"],
-];
-
-const PAGE_UPDATE_DATE = "09 يونيو 2026";
-
-const siteUpdates = [
-  ["تحديث شامل لكل الصفحات", PAGE_UPDATE_DATE, "مراجعة الصفحات الداخلية وتوحيد التبويبات وحالة التحديث."],
-  ["تحديث صفحات العضوية", PAGE_UPDATE_DATE, "إضافة أعضاء الجمعية وأعضاء الجمعية العمومية من الملفات الرسمية مع حجب البيانات الشخصية."],
-  ["تحديث قسم الشراكات", PAGE_UPDATE_DATE, "إبراز منصة إحسان والمركز الوطني وإضافة أسماء صور الشراكات."],
-  ["تحديث صفحات الحوكمة", PAGE_UPDATE_DATE, "إضافة سجلات اعتماد وملاحظات متابعة لكل صفحة حوكمة وتقارير."],
-];
-
 const featureStrip = [
   ["حوكمة وشفافية", ShieldCheck],
   ["برامج نوعية", BookOpen],
@@ -240,18 +218,6 @@ const governanceDisclosureItems = [
   ["اللوائح والسياسات", "policies", "14 سياسة", "11 سياسة منشورة", "سياسات الخصوصية، تعارض المصالح، الصلاحيات، وحفظ السجلات."],
   ["النموذج الشامل", "comprehensive-model", "14 قسما", "جاهز للعرض", "نموذج يجمع بيانات الجمعية والحوكمة والبرامج والتقارير في ملف واحد."],
   ["محاضر الجمعية", "assembly-minutes", "9 محاضر", "7 محاضر منشورة", "محاضر الجمعية العمومية واللجان مع ملخص القرارات والمتابعة."],
-];
-
-const governanceUpdates = [
-  ["تحديث إفصاح الحوكمة", "09 يونيو 2026", "إضافة بطاقات الإفصاح، التقارير، الخطط، القوائم، اللوائح، والمحاضر."],
-  ["تحديث صفحات الحوكمة", "09 يونيو 2026", "إظهار آخر تحديثات الصفحة داخل كل صفحة حوكمة وتقارير."],
-  ["تحديث ملفات PDF", "15 يونيو 2026", "استبدال ملفات العرض بترخيص الجمعية وقرار التسجيل وخطاب المجلس واللائحة الأساسية الحالية."],
-];
-
-const partnershipUpdates = [
-  ["تحديث صور الشراكات", "09 يونيو 2026", "إضافة خمس صور محلية بأسماء واضحة لكل شراكة."],
-  ["إبراز المنصات الوطنية", "09 يونيو 2026", "إظهار المركز الوطني ومنصة إحسان في الصفحة الرئيسية."],
-  ["تحديث بيانات الشراكات", "09 يونيو 2026", "إضافة أسماء الصور وسجل تحديثات الشراكات في الصفحة الداخلية."],
 ];
 
 const members = [
@@ -298,7 +264,6 @@ const sectionDirectory = [
   ["اللوائح والسياسات", "policies"],
   ["النموذج الشامل", "comprehensive-model"],
   ["محاضر الجمعية", "assembly-minutes"],
-  ["الشراكات", "partnerships"],
 ];
 
 const documentTitles = {
@@ -338,6 +303,12 @@ const subPages = {
   about: {
     title: "عن جمعية ديم للطفولة",
     intro: "صفحة تعريفية تفصيلية تعرض النشأة، نطاق العمل، المستفيدين، والبيانات الرسمية المستخرجة من ملفات الجمعية.",
+    overview: [
+      "ديم للطفولة؛",
+      "جمعية أهلية مسجلة لدى المركز الوطني لتنمية القطاع غير الربحي بترخيص رقم (1000824700) وتأسست بتاريخ (22/11/2025م) هي الجمعية الأولى المتخصصة في قطاع الطفولة بمنطقة جازان.",
+      "تمثل الجمعية نموذجاً وطنياً رائداً يسعى لبناء منظومة متكاملة تهدف إلى صناعة الطفولة في أبهى مراحل تكوينها بما يتواءم مع مستهدفات رؤية المملكة 2030 في تنمية القدرات البشرية، وترتكز الجمعية في منهجيتها على الاستثمار الاستراتيجي في \"مثلث التمكين\" (المختص، المربي، والطفل) لدمج احترافية التأهيل بإبداع البناء، وترسيخ معايير الإتقان عبر تأهيل كوادر وطنية تقود التغيير بفاعلية.",
+      "نحن في \"ديم\" نصهر الخبرات العلمية لتعزيز مدارك الطفل المعرفية وسلوكه الإيجابي من خلال برامج مهارية مبتكرة وعميقة الأثر لنُشيد جسراً من الوعي والاحتراف يربط قدرات الطفل المكنونة بطموحات الغد، ونكون الحاضنة الأرقى التي تُلهم الطفولة وتصون مستقبلها بجودة واستدامة.",
+    ],
     cards: [
       ["رقم الترخيص", officialData.licenseNumber],
       ["الرقم الوطني الموحد", officialData.unifiedNationalNumber],
@@ -352,7 +323,6 @@ const subPages = {
     intro: "صفحة تعرض أعضاء الجمعية المؤسسين والمرتبطين بالملفات الرسمية، مع حجب أرقام الهوية الوطنية والجوال مراعاة للخصوصية.",
     cards: [["الأعضاء المؤسسون", "11 عضوا في اللائحة الأساسية"], ["أنواع العضوية", "شرفية، عادية، فخرية"], ["اشتراك العضوية", "200 ريال سنويا للعضو العادي"], ["البيانات المحجوبة", "أرقام الهوية والجوال لا تعرض علنا"]],
     rows: associationMembers.map(([name, type, committee, city, status]) => [name, `${type} - ${committee} - المصدر: ${city} - الحالة: ${status}`]),
-    updates: [["استبدال بيانات الأعضاء", "15 يونيو 2026", "مستخرج من اللائحة"], ["حجب بيانات الهوية", "15 يونيو 2026", "حماية خصوصية"], ["ربط ملف اللائحة", "15 يونيو 2026", "مكتمل"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf", "/docs/deem-registration-decision.pdf", "/docs/deem-official-data-summary.pdf"],
   },
   board: {
@@ -374,7 +344,6 @@ const subPages = {
     intro: "صفحة تعرض الأعضاء الظاهرين في الملفات الرسمية وصفاتهم العامة، مع حجب بيانات الهوية الوطنية والجوال.",
     cards: [["الأعضاء الظاهرون في المجلس", "5 أعضاء"], ["المؤسسون في اللائحة", "11 اسما"], ["أهلية التصويت", "وفق نوع العضوية واللائحة"], ["خصوصية البيانات", "الهويات وأرقام الجوال محجوبة"]],
     rows: generalAssemblyMembers.map(([name, role, attendance, vote]) => [name, `${role} - الحضور: ${attendance} - ${vote}`]),
-    updates: [["استبدال بيانات الجمعية العمومية", "15 يونيو 2026", "وفق اللائحة وخطاب المجلس"], ["حجب البيانات الشخصية", "15 يونيو 2026", "مكتمل"], ["تفعيل ملف اللائحة", "15 يونيو 2026", "منشور"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf", "/docs/deem-board-formation-letter.pdf", "/docs/deem-official-data-summary.pdf"],
   },
   "vision-mission-strategy": {
@@ -408,7 +377,6 @@ const subPages = {
     intro: "إفصاحات حوكمة مستخرجة من اللائحة الأساسية وتشمل النشر، التقرير السنوي، السجلات، والرقابة.",
     cards: [["التقرير السنوي", "يتضمن بيانات المجلس واللجان والاجتماعات والعقود"], ["النشر الإلكتروني", "نشر القوائم والتقارير في موقع الجمعية"], ["إدارة السجلات", "سجلات عضوية ومحاضر وممتلكات ومستفيدين"], ["مكافحة غسل الأموال", "التزام بسجلات ووثائق وفق النظام"]],
     rows: [["الإفصاح السنوي", "يشمل أسماء أعضاء المجلس واللجان ومؤهلاتهم وخبراتهم وعدد الاجتماعات"], ["القوائم المالية", "تعرض على الجمعية العمومية ثم تزود للمركز وتنشر في الموقع"], ["التقارير الدورية", "تقرير دوري يرفع لمجلس الإدارة مرة كل ثلاثة أشهر"], ["السجلات النظامية", "عضوية، محاضر، موظفون، مستفيدون، ممتلكات، إيصالات، صرف، اشتراكات"], ["الاحتفاظ بالبيانات", "تحتفظ الجمعية بالسجلات والمستندات وفق المدد النظامية"]],
-    updates: [["استخراج إفصاحات الحوكمة", "15 يونيو 2026", "من اللائحة الأساسية"], ["استبدال الملفات", "15 يونيو 2026", "مكتمل"], ["تفعيل الروابط", "15 يونيو 2026", "منشور"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf", "/docs/deem-license.pdf", "/docs/deem-official-data-summary.pdf"],
   },
   media: {
@@ -416,28 +384,6 @@ const subPages = {
     intro: "أخبار، فعاليات، وإعلانات دورية عن برامج جمعية ديم للطفولة.",
     cards: news.map(([title, date, excerpt]) => [title, `${date} - ${excerpt}`]),
     rows: [["البيانات الصحفية", "14 خبر"], ["الفعاليات السنوية", "22 فعالية"], ["النشرات البريدية", "9 نشرات"], ["صور المعرض", "68 صورة"]],
-  },
-  partners: {
-    title: "الشراكات والتكاملات",
-    intro: "صفحة محدثة تعرض شراكات مساهمة في التوعية والتمكين التقني وتنفيذ المبادرات المجتمعية، مع أسماء صور الشراكات والمنصات البارزة.",
-    cards: [
-      ...linkedPlatforms.map(([name, , body, tag]) => [name, `${tag} - ${body}`]),
-      ...companies.map(([company, , role, imageName]) => [company, `${role} - اسم الصورة: ${imageName}`]),
-    ],
-    rows: [["شراكات تقنية", "3 شراكات"], ["شراكات وطنية", "5 شراكات"], ["مذكرات تعاون", "11 مذكرة"], ["مبادرات مشتركة", "7 مبادرات"], ["صور الشراكات", "5 ملفات SVG محلية"], ["منصات بارزة", "المركز الوطني ومنصة إحسان"]],
-    updates: [["تحديث صور الشراكات", "09 يونيو 2026", "منشور"], ["إبراز المنصات الوطنية", "09 يونيو 2026", "مكتمل"], ["توحيد تسمية القسم", "09 يونيو 2026", "مكتمل"]],
-    docs: ["/docs/deem-license.pdf", "/docs/deem-current-basic-bylaw.pdf", "/docs/deem-official-data-summary.pdf"],
-  },
-  partnerships: {
-    title: "الشراكات",
-    intro: "شراكات وجهات مرتبطة بدعم البرامج والتوعية والتمكين التقني وتنفيذ المبادرات، مع إبراز الجهات الوطنية والمنصات المتاحة.",
-    cards: [
-      ...linkedPlatforms.map(([name, , body, tag]) => [name, `${tag} - ${body}`]),
-      ...companies.map(([company, , role, imageName]) => [company, `${role} - اسم الصورة: ${imageName}`]),
-    ],
-    rows: [["عدد الشراكات", "11 شراكة"], ["مبادرات مشتركة", "7 مبادرات"], ["مجالات التعاون", "تقنية، تعليم، صحة نفسية، توعية"], ["آخر اتفاقية", "مايو 2026"], ["ملفات الصور", "stc, sabic, aramco, alrajhi, mobily"], ["آخر تحديث", "09 يونيو 2026"]],
-    updates: [["تحديث بيانات الشراكات", "09 يونيو 2026", "منشور"], ["إضافة أسماء الصور", "09 يونيو 2026", "مكتمل"], ["مراجعة الروابط", "09 يونيو 2026", "مكتمل"]],
-    docs: ["/docs/deem-license.pdf", "/docs/deem-current-basic-bylaw.pdf", "/docs/deem-official-data-summary.pdf"],
   },
   contact: {
     title: "تواصل معنا",
@@ -467,7 +413,6 @@ const subPages = {
     intro: "صفحة التقارير تعرض متطلبات التقرير السنوي والدوري كما وردت في اللائحة، مع روابط الملفات الرسمية الحالية.",
     cards: [["التقرير السنوي", "يتضمن الحوكمة والاجتماعات واللجان والنتائج"], ["التقرير الدوري", "يرفع لمجلس الإدارة كل ثلاثة أشهر"], ["القوائم المالية", "تعتمد من الجمعية العمومية وتنشر في الموقع"], ["المراجع الخارجي", "مراجع حسابات مرخص"]],
     rows: [["محتوى التقرير السنوي", "أعضاء المجلس، اللجان، الاجتماعات، المكافآت، العقود، النتائج، والفروقات الجوهرية"], ["التقرير الدوري", "تقرير موقع من المسؤول التنفيذي يعرض على مجلس الإدارة مرة كل ثلاثة أشهر"], ["نشر القوائم", "بعد المصادقة تزود للمركز وتنشر في الموقع الإلكتروني للجمعية"], ["الاحتفاظ بالمستندات", "تحتفظ الجمعية بالسجلات في مقرها وتمكن المركز من الاطلاع عليها"]],
-    updates: [["استبدال صفحة التقارير", "15 يونيو 2026", "وفق اللائحة"], ["إضافة متطلبات التقرير السنوي", "15 يونيو 2026", "مكتمل"], ["ربط الملفات الرسمية", "15 يونيو 2026", "منشور"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf", "/docs/deem-license.pdf", "/docs/deem-official-data-summary.pdf"],
   },
   plans: {
@@ -475,7 +420,6 @@ const subPages = {
     intro: "خطة عمل مبنية على أهداف اللائحة الأساسية: تأهيل الطفولة، تعزيز القدرات، تقديم البرامج، تمكين المربين، وتوعية المجتمع.",
     cards: [["المحور الأول", "التأهيل المتخصص لمراحل الطفولة"], ["المحور الثاني", "تعزيز القدرات المعرفية والسلوكية"], ["المحور الثالث", "برامج تربوية ومهارية"], ["المحور الرابع", "توعية المجتمع وتمكين المربين"]],
     rows: bylawObjectives.map((objective, index) => [`مسار الخطة ${index + 1}`, objective]),
-    updates: [["إعادة بناء صفحة الخطط", "15 يونيو 2026", "حسب أهداف اللائحة"], ["ربط الخطة باللائحة", "15 يونيو 2026", "مكتمل"], ["تفعيل الصفحة الفرعية", "15 يونيو 2026", "منشور"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf"],
   },
   "financial-statements": {
@@ -483,7 +427,6 @@ const subPages = {
     intro: "توضح هذه الصفحة متطلبات الشؤون المالية والقوائم والسجلات كما وردت في اللائحة الأساسية الحالية.",
     cards: [["السنة المالية", "1 يناير إلى 31 ديسمبر"], ["المراجع الخارجي", "مراجع حسابات مرخص"], ["الحساب البنكي", associationContact.bank], ["الآيبان", associationContact.iban]],
     rows: bylawFinanceRules,
-    updates: [["استبدال القوائم السابقة", "15 يونيو 2026", "بمتطلبات اللائحة"], ["إضافة بيانات البنك", "15 يونيو 2026", "مكتمل"], ["ربط ملف اللائحة", "15 يونيو 2026", "منشور"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf", "/docs/deem-license.pdf"],
   },
   "basic-bylaw": {
@@ -491,7 +434,6 @@ const subPages = {
     intro: "اللائحة الأساسية الحالية لجمعية ديم للطفولة كما وردت في الملف الرسمي المرفوع، وتشمل التعريفات والأهداف والعضوية وتنظيم الجمعية.",
     cards: [["رقم الترخيص", officialData.licenseNumber], ["تاريخ اللائحة", "1447/05/29هـ"], ["عدد الصفحات", "35 صفحة"], ["المقر والنطاق", officialData.headquarters]],
     rows: [["هدف 1", "تأهيل متخصص في مجال مراحل الطفولة"], ["هدف 2", "تعزيز قدرات الطفل في الجوانب المعرفية والسلوكية"], ["هدف 3", "تقديم مجال تربوي مهاري للطفل"], ["هدف 4", "تمكين المربين والباحثين في تربية الطفل"], ["هدف 5", "توعية المجتمع بخصوص مراحل الطفولة وتحدياتها"], ["قيمة الاشتراك السنوي", "200 ريال للعضو العادي كما ورد في اللائحة"]],
-    updates: [["إضافة اللائحة الأساسية الحالية", "15 يونيو 2026", "منشور"], ["ربط الملف الرسمي", "15 يونيو 2026", "مكتمل"], ["استخراج بيانات الأهداف", "15 يونيو 2026", "مكتمل"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf"],
   },
   policies: {
@@ -499,7 +441,6 @@ const subPages = {
     intro: "مكتبة اللوائح والسياسات المستخرجة من اللائحة الأساسية، وتشمل العضوية، الحوكمة، السجلات، الشؤون المالية، ومكافحة غسل الأموال.",
     cards: [["لائحة العضوية", "أنواع العضوية والحقوق والاشتراكات"], ["حوكمة المجلس", "اختصاصات المجلس والرئيس واللجان"], ["الشؤون المالية", "الموارد، السنة المالية، القوائم، الصرف"], ["مكافحة غسل الأموال", "سجلات ووثائق وإبلاغ عند الاشتباه"]],
     rows: [...bylawMembershipRules, ...bylawFinanceRules.slice(2, 6)],
-    updates: [["استبدال السياسات العامة", "15 يونيو 2026", "ببنود اللائحة"], ["إضافة مكافحة غسل الأموال", "15 يونيو 2026", "مستخرج"], ["ربط الملفات الرسمية", "15 يونيو 2026", "مكتمل"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf"],
   },
   "comprehensive-model": {
@@ -520,7 +461,6 @@ const subPages = {
       ["عدد أعضاء المجلس", "5 أعضاء"],
       ["السنة المالية", "1 يناير إلى 31 ديسمبر"],
     ],
-    updates: [["إعادة بناء النموذج الشامل", "15 يونيو 2026", "من الملفات الرسمية"], ["إضافة بيانات الترخيص والمجلس", "15 يونيو 2026", "مكتمل"], ["استبدال الروابط", "15 يونيو 2026", "منشور"]],
     docs: officialDocs.map(([, , , href]) => href),
   },
   "assembly-minutes": {
@@ -528,7 +468,6 @@ const subPages = {
     intro: "صفحة محاضر الجمعية تعرض قواعد إعداد وحفظ وتزويد محاضر الاجتماعات كما وردت في اللائحة الأساسية.",
     cards: [["محاضر الجمعية العمومية", "ضمن السجلات الدورية"], ["محاضر مجلس الإدارة", "ضمن السجلات الدورية"], ["التزويد للمركز", "خلال 15 يوما لمحاضر الجمعية العمومية"], ["مكان الحفظ", "مقر إدارة الجمعية"]],
     rows: [["سجل محاضر الجمعية العمومية", "من السجلات الدورية المطلوبة"], ["سجل محاضر مجلس الإدارة", "من السجلات الدورية المطلوبة"], ["محاضر اللجان", "تحفظ بحسب قرارات تشكيل اللجان واختصاصاتها"], ["إتاحة الاطلاع", "تمكن الجمعية المركز من الاطلاع وتقديم المستندات المطلوبة"]],
-    updates: [["استبدال المحاضر السابقة", "15 يونيو 2026", "بقواعد اللائحة"], ["ربط ملف اللائحة", "15 يونيو 2026", "مكتمل"], ["تفعيل تبويب الملفات", "15 يونيو 2026", "منشور"]],
     docs: ["/docs/deem-current-basic-bylaw.pdf"],
   },
   volunteer: {
@@ -573,7 +512,7 @@ function Header({ openModal, openPage }) {
         <a className="brand" href="#home" aria-label="جمعية ديم للطفولة">
           <img src="/deem-logo.png" alt="شعار جمعية ديم للطفولة" />
         </a>
-        <nav className={menuOpen ? "nav nav--open" : "nav"} aria-label="التنقل الرئيسي">
+        <nav id="primary-navigation" className={menuOpen ? "nav nav--open" : "nav"} aria-label="التنقل الرئيسي">
           {nav.map(([item, id]) => (
             <button type="button" key={item} onClick={() => { id === "home" ? openPage(null) : openPage(id); setMenuOpen(false); }}>{item}</button>
           ))}
@@ -582,7 +521,16 @@ function Header({ openModal, openPage }) {
           <Button className="deem-action deem-action--outline" variant="outline" type="button" onClick={() => openModal("verify")}>تحقق من الترخيص</Button>
           <Button className="deem-action deem-action--outline" variant="outline" type="button" onClick={() => openModal("login")}>تسجيل دخول</Button>
           <Button className="deem-action" type="button" onClick={() => openModal("join")}>انضم الآن</Button>
-          <button className="menu-button" type="button" aria-label="فتح القائمة" onClick={() => setMenuOpen((value) => !value)}><Menu size={22} /></button>
+          <button
+            className="menu-button"
+            type="button"
+            aria-controls="primary-navigation"
+            aria-expanded={menuOpen}
+            aria-label={menuOpen ? "إغلاق القائمة" : "فتح القائمة"}
+            onClick={() => setMenuOpen((value) => !value)}
+          >
+            {menuOpen ? <X size={22} /> : <Menu size={22} />}
+          </button>
         </div>
       </div>
     </header>
@@ -598,9 +546,6 @@ function Hero({ openModal }) {
           <p>تمكين الأطفال عبر برامج نوعية وشراكات فاعلة تحقق بيئة آمنة ومحفزة للنمو والازدهار.</p>
           <div className="hero__buttons">
             <Button className="deem-action" type="button" onClick={() => openModal("join")}>انضم الآن <HeartHandshake data-icon="inline-end" /></Button>
-            <Button className="deem-action deem-action--outline" variant="outline" asChild>
-              <a href="#partners">استعرض الشراكات <ArrowLeft data-icon="inline-end" /></a>
-            </Button>
           </div>
           <div className="trust-row">
             <Badge variant="secondary"><ShieldCheck size={14} /> رقم الترخيص: {officialData.licenseNumber}</Badge>
@@ -628,7 +573,10 @@ function About({ openModal, openPage }) {
       <div className="container about-summary">
         <div>
           <h2>نبذة عن الجمعية</h2>
-          <p>جمعية ديم للطفولة جمعية أهلية مسجلة تهدف إلى رعاية الطفولة وتمكينها من خلال برامج نوعية ومبادرات مستدامة، بالشراكة مع الأسرة والمجتمع والجهات الحكومية والخاصة، وفق الحوكمة والشفافية.</p>
+          <p><strong>ديم للطفولة؛</strong></p>
+          <p>جمعية أهلية مسجلة لدى المركز الوطني لتنمية القطاع غير الربحي بترخيص رقم (1000824700) وتأسست بتاريخ (22/11/2025م) هي الجمعية الأولى المتخصصة في قطاع الطفولة بمنطقة جازان.</p>
+          <p>تمثل الجمعية نموذجاً وطنياً رائداً يسعى لبناء منظومة متكاملة تهدف إلى صناعة الطفولة في أبهى مراحل تكوينها بما يتواءم مع مستهدفات رؤية المملكة 2030 في تنمية القدرات البشرية، وترتكز الجمعية في منهجيتها على الاستثمار الاستراتيجي في "مثلث التمكين" (المختص، المربي، والطفل) لدمج احترافية التأهيل بإبداع البناء، وترسيخ معايير الإتقان عبر تأهيل كوادر وطنية تقود التغيير بفاعلية.</p>
+          <p>نحن في "ديم" نصهر الخبرات العلمية لتعزيز مدارك الطفل المعرفية وسلوكه الإيجابي من خلال برامج مهارية مبتكرة وعميقة الأثر لنُشيد جسراً من الوعي والاحتراف يربط قدرات الطفل المكنونة بطموحات الغد، ونكون الحاضنة الأرقى التي تُلهم الطفولة وتصون مستقبلها بجودة واستدامة.</p>
           <button className="soft-button" type="button" onClick={() => openModal("about")}>اقرأ المزيد</button>
         </div>
         <div className="feature-strip">
@@ -812,29 +760,6 @@ function Directory({ openPage }) {
   );
 }
 
-function SiteUpdates({ openPage }) {
-  return (
-    <section className="section site-updates-section" id="updates">
-      <div className="container section-head">
-        <button className="soft-button" type="button" onClick={() => openPage("comprehensive-model")}>عرض النموذج الشامل</button>
-        <div>
-          <span className="section-mark">آخر التحديثات</span>
-          <h2>تحديثات الموقع والصفحات</h2>
-        </div>
-      </div>
-      <div className="container site-updates-grid">
-        {siteUpdates.map(([title, date, body]) => (
-          <article key={title}>
-            <span>{date}</span>
-            <strong>{title}</strong>
-            <p>{body}</p>
-          </article>
-        ))}
-      </div>
-    </section>
-  );
-}
-
 function MediaPartners({ openModal }) {
   return (
     <section className="section media" id="media">
@@ -856,54 +781,6 @@ function MediaPartners({ openModal }) {
               </article>
             ))}
           </div>
-      </div>
-    </section>
-  );
-}
-
-function Partners() {
-  return (
-    <section className="section partners-section" id="partners">
-      <div className="container section-head">
-        <a className="soft-button" href="/docs/deem-license.pdf" target="_blank" rel="noreferrer">ملف الترخيص</a>
-        <div>
-          <span className="section-mark">شراكات</span>
-          <h2>شراكات وطنية وتقنية داعمة للطفولة</h2>
-        </div>
-      </div>
-      <div className="container featured-platforms">
-        <div className="featured-platforms__copy">
-          <span className="section-mark">شراكات بارزة</span>
-          <h3>منصات وجهات وطنية حاضرة في منظومة العمل غير الربحي</h3>
-          <p>إبراز مرئي للجهات والمنصات المرتبطة بملف الشراكات والحوكمة في الصفحة الرئيسية.</p>
-        </div>
-        <div className="featured-platforms__cards">
-          {linkedPlatforms.map(([name, logo, body, tag]) => (
-            <article key={name}>
-              <span>{tag}</span>
-              <img src={logo} alt={name} />
-              <strong>{name}</strong>
-              <p>{body}</p>
-            </article>
-          ))}
-        </div>
-      </div>
-      <div className="container animated-partners" aria-label="الشركات والتكاملات">
-        <div className="animated-partners__head">
-          <span className="section-mark">الشركات والتكاملات</span>
-          <h3>عرض متحرك للشراكات الداعمة</h3>
-        </div>
-        <div className="animated-partners__viewport">
-          <div className="animated-partners__track">
-            {[...companies, ...linkedPlatforms, ...companies].map(([name, logo, role], index) => (
-              <article key={`${name}-${index}`}>
-                <img src={logo} alt={name} />
-                <strong>{name}</strong>
-                <span>{role}</span>
-              </article>
-            ))}
-          </div>
-        </div>
       </div>
     </section>
   );
@@ -950,13 +827,6 @@ function FeaturedMembers({ pageId }) {
 function SubPage({ pageId, openPage, openModal }) {
   const page = subPages[pageId] || subPages.about;
   const docs = page.docs || governance.slice(0, 4).map(([, , , href]) => href);
-  const lastUpdated = page.lastUpdated || PAGE_UPDATE_DATE;
-  const defaultPageUpdates = [
-    ["مراجعة محتوى الصفحة", PAGE_UPDATE_DATE, "مكتمل"],
-    ["تحديث تجربة التبويبات", PAGE_UPDATE_DATE, "منشور"],
-    ["مراجعة الروابط والملفات", PAGE_UPDATE_DATE, "تم التحقق"],
-  ];
-  const pageUpdates = [...(page.updates || []), ...defaultPageUpdates].slice(0, 5);
 
   return (
     <main className="subpage">
@@ -967,7 +837,6 @@ function SubPage({ pageId, openPage, openModal }) {
             <h1>{page.title}</h1>
             <p>{page.intro}</p>
             <div className="subpage-meta">
-              <span>آخر تحديث: {lastUpdated}</span>
               <span>{page.dataNote || "بيانات رسمية ووصفية قابلة للتحديث"}</span>
             </div>
             <div className="subpage-actions">
@@ -977,11 +846,6 @@ function SubPage({ pageId, openPage, openModal }) {
                 <a href={docs[0] || "/docs/deem-license.pdf"} target="_blank" rel="noreferrer">تحميل ملف PDF</a>
               </Button>
             </div>
-            <Alert className="subpage-update-alert">
-              <CheckCircle2 />
-              <AlertTitle>تم تحديث هذه الصفحة</AlertTitle>
-              <AlertDescription>تمت مراجعة المحتوى، التبويبات، روابط الملفات، وسجل التحديثات بتاريخ {lastUpdated}.</AlertDescription>
-            </Alert>
           </div>
           <img
             src="/hero-children-1200.jpg"
@@ -996,17 +860,49 @@ function SubPage({ pageId, openPage, openModal }) {
 
       <FeaturedMembers pageId={pageId} />
 
+      {docs && docs.length > 0 && (
+        <section className="subpage-docs-strip">
+          <div className="container">
+            <h2 className="subpage-docs-strip__title">الوثائق الرسمية</h2>
+            <div className="subpage-docs-strip__grid">
+              {docs.map((href, index) => {
+                const doc = documentTitles[href] || governance.find(([, , , docHref]) => docHref === href);
+                const title = doc?.[0] || "ملف تنظيمي";
+                const meta = doc?.[1] || "ملف PDF";
+                const Icon = doc?.[2] || FileText;
+                return (
+                  <a href={href} target="_blank" rel="noreferrer" key={`strip-${href}-${index}`}>
+                    <Icon size={20} />
+                    <span>{title}</span>
+                    <em>{meta}</em>
+                    <Download size={16} />
+                  </a>
+                );
+              })}
+            </div>
+          </div>
+        </section>
+      )}
+
       <section className="section subpage-tabs-section">
         <div className="container">
           <Tabs defaultValue="summary" className="deem-tabs">
             <TabsList className="deem-tabs__list">
               <TabsTrigger value="summary">الملخص</TabsTrigger>
               <TabsTrigger value="details">البيانات</TabsTrigger>
-              <TabsTrigger value="updates">التحديثات</TabsTrigger>
               <TabsTrigger value="docs">الملفات</TabsTrigger>
             </TabsList>
 
             <TabsContent value="summary">
+              {page.overview && (
+                <div className="subpage-overview">
+                  {page.overview.map((paragraph, index) => (
+                    index === 0
+                      ? <p key={index}><strong>{paragraph}</strong></p>
+                      : <p key={index}>{paragraph}</p>
+                  ))}
+                </div>
+              )}
               <div className="subpage-grid">
                 {page.cards.map(([title, body]) => (
                   <Card className="deem-card" key={title}>
@@ -1036,24 +932,6 @@ function SubPage({ pageId, openPage, openModal }) {
                   ))}
                 </CardContent>
               </Card>
-            </TabsContent>
-
-            <TabsContent value="updates">
-              <div className="page-updates">
-                <div className="page-updates__head">
-                  <span className="section-mark">آخر تحديثات الصفحة</span>
-                  <h2>اعتمادات وملاحظات متابعة</h2>
-                </div>
-                <div className="page-updates__grid">
-                  {pageUpdates.map(([title, date, status]) => (
-                    <article key={`${title}-${date}`}>
-                      <strong>{title}</strong>
-                      <span>{date}</span>
-                      <em>{status}</em>
-                    </article>
-                  ))}
-                </div>
-              </div>
             </TabsContent>
 
             <TabsContent value="docs">
@@ -1339,7 +1217,7 @@ function App() {
   };
 
   return (
-    <>
+    <Direction.DirectionProvider dir="rtl">
       <TopBar />
       <Header openModal={openModal} openPage={openPage} />
       {activePage ? (
@@ -1348,16 +1226,20 @@ function App() {
         <main>
           <Hero openModal={openModal} />
           <About openModal={openModal} openPage={openPage} />
+          <VisionStrategy openPage={openPage} />
+          <Programs openModal={openModal} />
+          <GalleryStats openModal={openModal} />
+          <MediaPartners openModal={openModal} />
           <Governance openPage={openPage} />
-          <Partners />
+          <Directory openPage={openPage} />
           <Newsletter />
         </main>
       )}
       <Footer openPage={openPage} />
-      <button className="floating-wa" type="button" aria-label="تواصل سريع" onClick={() => openModal("login")}><MessageCircle size={23} /></button>
+      <button className="floating-wa" type="button" aria-label="تواصل سريع" onClick={() => openPage("contact")}><MessageCircle size={23} /></button>
       <Modal activeModal={activeModal} closeModal={closeModal} />
-      <Toaster position="top-center" richColors />
-    </>
+      <Toaster position="top-center" richColors dir="rtl" />
+    </Direction.DirectionProvider>
   );
 }
 

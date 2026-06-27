@@ -6,16 +6,18 @@ This guide documents the current UI/UX direction for the Deem Association websit
 
 ## Brand Tokens
 
-- Primary: teal `#0f827d`
-- Accent: purple `#8a52a5`
-- Background: white `#ffffff`
-- Soft surface: `#f4fbfb`
-- Text: `#132f36`
-- Muted text: `#64757b`
-- Border: `#dceaea`
+- Primary: deep teal `oklch(43% 0.105 190)`
+- Support teal: `oklch(68% 0.105 190)`
+- Accent: humane purple `oklch(47% 0.145 322)`
+- Warm highlight: gold `oklch(76% 0.14 78)` used sparingly for warmth
+- Background surface: `oklch(99% 0.006 190)`
+- Soft surface: `oklch(97% 0.018 190)`
+- Text: `oklch(24% 0.04 205)`
+- Muted text: `oklch(44% 0.032 205)`
+- Border: `oklch(88% 0.032 190)`
 - Radius: `8px`
 
-The shadcn theme is mapped in `src/styles.css` through Tailwind v4 `@theme inline` tokens.
+The shadcn theme is mapped in `src/styles.css` through Tailwind v4 `@theme inline` tokens. Use the semantic CSS variables from `:root` rather than one-off hex or rgba values.
 
 ## Core Components
 
@@ -42,6 +44,7 @@ The shadcn theme is mapped in `src/styles.css` through Tailwind v4 `@theme inlin
 - Images need descriptive `alt` text unless decorative.
 - Dialogs use shadcn/Radix accessible primitives.
 - Focus states use shadcn focus-visible rings plus existing semantic colors.
+- Custom buttons and links use the shared `:focus-visible` ring in `src/styles.css`.
 - Interactive marquee pauses on hover and stops when reduced motion is enabled.
 
 ## Responsive Behavior
