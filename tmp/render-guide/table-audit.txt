@@ -1,0 +1,77 @@
+table 1: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1872, 1872, 1872, 1872, 1872]
+  row 1: tcW=[1872, 1872, 1872, 1872, 1872] sum=9360
+table 2: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  row 1: tcW=[9360] sum=9360
+table 3: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1650, 3855, 3855]
+  row 1: tcW=[1650, 3855, 3855] sum=9360
+  row 2: tcW=[1650, 3855, 3855] sum=9360
+  row 3: tcW=[1650, 3855, 3855] sum=9360
+table 4: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1872, 1872, 1872, 1872, 1872]
+  row 1: tcW=[1872, 1872, 1872, 1872, 1872] sum=9360
+table 5: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1900, 1800, 5660]
+  row 1: tcW=[1900, 1800, 5660] sum=9360
+  row 2: tcW=[1900, 1800, 5660] sum=9360
+  row 3: tcW=[1900, 1800, 5660] sum=9360
+  row 4: tcW=[1900, 1800, 5660] sum=9360
+  row 5: tcW=[1900, 1800, 5660] sum=9360
+  row 6: tcW=[1900, 1800, 5660] sum=9360
+table 6: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2400, 2100, 4860]
+  row 1: tcW=[2400, 2100, 4860] sum=9360
+  row 2: tcW=[2400, 2100, 4860] sum=9360
+  row 3: tcW=[2400, 2100, 4860] sum=9360
+  row 4: tcW=[2400, 2100, 4860] sum=9360
+  row 5: tcW=[2400, 2100, 4860] sum=9360
+  row 6: tcW=[2400, 2100, 4860] sum=9360
+table 7: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  row 1: tcW=[9360] sum=9360
+table 8: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[4680, 4680]
+  row 1: tcW=[4680, 4680] sum=9360
+  row 2: tcW=[4680, 4680] sum=9360
+  row 3: tcW=[4680, 4680] sum=9360
+  row 4: tcW=[4680, 4680] sum=9360
+table 9: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  row 1: tcW=[9360] sum=9360
+table 10: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2600, 6760]
+  row 1: tcW=[2600, 6760] sum=9360
+  row 2: tcW=[2600, 6760] sum=9360
+  row 3: tcW=[2600, 6760] sum=9360
+  row 4: tcW=[2600, 6760] sum=9360
+  row 5: tcW=[2600, 6760] sum=9360
+  row 6: tcW=[2600, 6760] sum=9360
+  row 7: tcW=[2600, 6760] sum=9360
+table 11: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[3100, 6260]
+  row 1: tcW=[3100, 6260] sum=9360
+  row 2: tcW=[3100, 6260] sum=9360
+  row 3: tcW=[3100, 6260] sum=9360
+  row 4: tcW=[3100, 6260] sum=9360
+  row 5: tcW=[3100, 6260] sum=9360
+  row 6: tcW=[3100, 6260] sum=9360
+table 12: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2400, 3480, 3480]
+  row 1: tcW=[2400, 3480, 3480] sum=9360
+  row 2: tcW=[2400, 3480, 3480] sum=9360
+  row 3: tcW=[2400, 3480, 3480] sum=9360
+  row 4: tcW=[2400, 3480, 3480] sum=9360
+  row 5: tcW=[2400, 3480, 3480] sum=9360
+table 13: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  row 1: tcW=[9360] sum=9360
+table 14: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1000, 4480, 3880]
+  row 1: tcW=[1000, 4480, 3880] sum=9360
+  row 2: tcW=[1000, 4480, 3880] sum=9360
+  row 3: tcW=[1000, 4480, 3880] sum=9360
+  row 4: tcW=[1000, 4480, 3880] sum=9360
+  row 5: tcW=[1000, 4480, 3880] sum=9360
+  row 6: tcW=[1000, 4480, 3880] sum=9360
+  row 7: tcW=[1000, 4480, 3880] sum=9360
+table 15: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  row 1: tcW=[9360] sum=9360
+table 16: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2700, 6660]
+  row 1: tcW=[2700, 6660] sum=9360
+  row 2: tcW=[2700, 6660] sum=9360
+  row 3: tcW=[2700, 6660] sum=9360
+  row 4: tcW=[2700, 6660] sum=9360
+  row 5: tcW=[2700, 6660] sum=9360
+  row 6: tcW=[2700, 6660] sum=9360
+  row 7: tcW=[2700, 6660] sum=9360
+  row 8: tcW=[2700, 6660] sum=9360
+  row 9: tcW=[2700, 6660] sum=9360
+OK: all tables have matching tblW, tblInd, tblGrid, and tcW

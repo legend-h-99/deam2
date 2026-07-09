@@ -1,0 +1,171 @@
+table 1: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2340, 2340, 2340, 2340]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2340, 2340, 2340, 2340] sum=9360
+table 2: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 3: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 4: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2340, 2340, 2340, 2340]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2340, 2340, 2340, 2340] sum=9360
+table 5: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2400, 6960]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2400, 6960] sum=9360
+  row 2: tcW=[2400, 6960] sum=9360
+  row 3: tcW=[2400, 6960] sum=9360
+  row 4: tcW=[2400, 6960] sum=9360
+  row 5: tcW=[2400, 6960] sum=9360
+table 6: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 7: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 8: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[3120, 3120, 3120]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[3120, 3120, 3120] sum=9360
+table 9: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 10: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2500, 6860]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2500, 6860] sum=9360
+  row 2: tcW=[2500, 6860] sum=9360
+  row 3: tcW=[2500, 6860] sum=9360
+  row 4: tcW=[2500, 6860] sum=9360
+  row 5: tcW=[2500, 6860] sum=9360
+  row 6: tcW=[2500, 6860] sum=9360
+table 11: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 12: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 13: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 14: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[3120, 3120, 3120]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[3120, 3120, 3120] sum=9360
+  row 2: tcW=[3120, 3120, 3120] sum=9360
+  row 3: tcW=[3120, 3120, 3120] sum=9360
+  row 4: tcW=[3120, 3120, 3120] sum=9360
+table 15: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 16: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2340, 2340, 2340, 2340]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2340, 2340, 2340, 2340] sum=9360
+table 17: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1900, 1300, 2600, 3560]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1900, 1300, 2600, 3560] sum=9360
+  row 2: tcW=[1900, 1300, 2600, 3560] sum=9360
+  row 3: tcW=[1900, 1300, 2600, 3560] sum=9360
+table 18: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2340, 2340, 2340, 2340]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2340, 2340, 2340, 2340] sum=9360
+table 19: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 20: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[6660, 2700]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[6660, 2700] sum=9360
+  row 2: tcW=[6660, 2700] sum=9360
+  row 3: tcW=[6660, 2700] sum=9360
+  row 4: tcW=[6660, 2700] sum=9360
+  row 5: tcW=[6660, 2700] sum=9360
+  row 6: tcW=[6660, 2700] sum=9360
+  row 7: tcW=[6660, 2700] sum=9360
+  row 8: tcW=[6660, 2700] sum=9360
+table 21: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 22: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 23: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[3100, 1600, 4660]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[3100, 1600, 4660] sum=9360
+  row 2: tcW=[3100, 1600, 4660] sum=9360
+  row 3: tcW=[3100, 1600, 4660] sum=9360
+  row 4: tcW=[3100, 1600, 4660] sum=9360
+  row 5: tcW=[3100, 1600, 4660] sum=9360
+table 24: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[3600, 1500, 4260]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[3600, 1500, 4260] sum=9360
+  row 2: tcW=[3600, 1500, 4260] sum=9360
+  row 3: tcW=[3600, 1500, 4260] sum=9360
+  row 4: tcW=[3600, 1500, 4260] sum=9360
+  row 5: tcW=[3600, 1500, 4260] sum=9360
+  row 6: tcW=[3600, 1500, 4260] sum=9360
+  row 7: tcW=[3600, 1500, 4260] sum=9360
+table 25: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 26: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1800, 2800, 4760]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1800, 2800, 4760] sum=9360
+  row 2: tcW=[1800, 2800, 4760] sum=9360
+  row 3: tcW=[1800, 2800, 4760] sum=9360
+  row 4: tcW=[1800, 2800, 4760] sum=9360
+  row 5: tcW=[1800, 2800, 4760] sum=9360
+  row 6: tcW=[1800, 2800, 4760] sum=9360
+table 27: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2200, 7160]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2200, 7160] sum=9360
+  row 2: tcW=[2200, 7160] sum=9360
+  row 3: tcW=[2200, 7160] sum=9360
+table 28: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 29: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 30: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[3000, 6360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[3000, 6360] sum=9360
+  row 2: tcW=[3000, 6360] sum=9360
+  row 3: tcW=[3000, 6360] sum=9360
+  row 4: tcW=[3000, 6360] sum=9360
+  row 5: tcW=[3000, 6360] sum=9360
+  row 6: tcW=[3000, 6360] sum=9360
+  row 7: tcW=[3000, 6360] sum=9360
+table 31: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 32: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2340, 2340, 2340, 2340]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2340, 2340, 2340, 2340] sum=9360
+table 33: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 34: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2850, 1250, 1500, 3760]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 2: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 3: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 4: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 5: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 6: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 7: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 8: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 9: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 10: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 11: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 12: tcW=[2850, 1250, 1500, 3760] sum=9360
+  row 13: tcW=[2850, 1250, 1500, 3760] sum=9360
+table 35: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 36: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[1250, 8110]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[1250, 8110] sum=9360
+table 37: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[9360]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[9360] sum=9360
+table 38: tblW=dxa:9360 tblInd=dxa:120 grid_sum=9360 grid=[2340, 2340, 2340, 2340]
+  ISSUE: table indent should match start cell margin (140 DXA) so the visible border aligns with body text
+  row 1: tcW=[2340, 2340, 2340, 2340] sum=9360
+ISSUES: 38

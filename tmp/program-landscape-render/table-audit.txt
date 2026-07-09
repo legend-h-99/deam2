@@ -1,0 +1,133 @@
+table 1: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3492, 3492, 3492, 3492]
+  row 1: tcW=[3492, 3492, 3492, 3492] sum=13968
+table 2: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 3: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 4: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3492, 3492, 3492, 3492]
+  row 1: tcW=[3492, 3492, 3492, 3492] sum=13968
+table 5: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3582, 10386]
+  row 1: tcW=[3582, 10386] sum=13968
+  row 2: tcW=[3582, 10386] sum=13968
+  row 3: tcW=[3582, 10386] sum=13968
+  row 4: tcW=[3582, 10386] sum=13968
+  row 5: tcW=[3582, 10386] sum=13968
+table 6: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 7: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 8: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[4656, 4656, 4656]
+  row 1: tcW=[4656, 4656, 4656] sum=13968
+table 9: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 10: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3731, 10237]
+  row 1: tcW=[3731, 10237] sum=13968
+  row 2: tcW=[3731, 10237] sum=13968
+  row 3: tcW=[3731, 10237] sum=13968
+  row 4: tcW=[3731, 10237] sum=13968
+  row 5: tcW=[3731, 10237] sum=13968
+  row 6: tcW=[3731, 10237] sum=13968
+table 11: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 12: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 13: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 14: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[4656, 4656, 4656]
+  row 1: tcW=[4656, 4656, 4656] sum=13968
+  row 2: tcW=[4656, 4656, 4656] sum=13968
+  row 3: tcW=[4656, 4656, 4656] sum=13968
+  row 4: tcW=[4656, 4656, 4656] sum=13968
+table 15: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 16: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3492, 3492, 3492, 3492]
+  row 1: tcW=[3492, 3492, 3492, 3492] sum=13968
+table 17: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[2835, 1940, 3880, 5313]
+  row 1: tcW=[2835, 1940, 3880, 5313] sum=13968
+  row 2: tcW=[2835, 1940, 3880, 5313] sum=13968
+  row 3: tcW=[2835, 1940, 3880, 5313] sum=13968
+table 18: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3492, 3492, 3492, 3492]
+  row 1: tcW=[3492, 3492, 3492, 3492] sum=13968
+table 19: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 20: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[9939, 4029]
+  row 1: tcW=[9939, 4029] sum=13968
+  row 2: tcW=[9939, 4029] sum=13968
+  row 3: tcW=[9939, 4029] sum=13968
+  row 4: tcW=[9939, 4029] sum=13968
+  row 5: tcW=[9939, 4029] sum=13968
+  row 6: tcW=[9939, 4029] sum=13968
+  row 7: tcW=[9939, 4029] sum=13968
+  row 8: tcW=[9939, 4029] sum=13968
+table 21: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 22: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 23: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[4626, 2388, 6954]
+  row 1: tcW=[4626, 2388, 6954] sum=13968
+  row 2: tcW=[4626, 2388, 6954] sum=13968
+  row 3: tcW=[4626, 2388, 6954] sum=13968
+  row 4: tcW=[4626, 2388, 6954] sum=13968
+  row 5: tcW=[4626, 2388, 6954] sum=13968
+table 24: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[5372, 2238, 6358]
+  row 1: tcW=[5372, 2238, 6358] sum=13968
+  row 2: tcW=[5372, 2238, 6358] sum=13968
+  row 3: tcW=[5372, 2238, 6358] sum=13968
+  row 4: tcW=[5372, 2238, 6358] sum=13968
+  row 5: tcW=[5372, 2238, 6358] sum=13968
+  row 6: tcW=[5372, 2238, 6358] sum=13968
+  row 7: tcW=[5372, 2238, 6358] sum=13968
+table 25: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 26: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[2686, 4178, 7104]
+  row 1: tcW=[2686, 4178, 7104] sum=13968
+  row 2: tcW=[2686, 4178, 7104] sum=13968
+  row 3: tcW=[2686, 4178, 7104] sum=13968
+  row 4: tcW=[2686, 4178, 7104] sum=13968
+  row 5: tcW=[2686, 4178, 7104] sum=13968
+  row 6: tcW=[2686, 4178, 7104] sum=13968
+table 27: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3283, 10685]
+  row 1: tcW=[3283, 10685] sum=13968
+  row 2: tcW=[3283, 10685] sum=13968
+  row 3: tcW=[3283, 10685] sum=13968
+table 28: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 29: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 30: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[4477, 9491]
+  row 1: tcW=[4477, 9491] sum=13968
+  row 2: tcW=[4477, 9491] sum=13968
+  row 3: tcW=[4477, 9491] sum=13968
+  row 4: tcW=[4477, 9491] sum=13968
+  row 5: tcW=[4477, 9491] sum=13968
+  row 6: tcW=[4477, 9491] sum=13968
+  row 7: tcW=[4477, 9491] sum=13968
+table 31: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 32: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3492, 3492, 3492, 3492]
+  row 1: tcW=[3492, 3492, 3492, 3492] sum=13968
+table 33: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 34: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[4253, 1865, 2238, 5612]
+  row 1: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 2: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 3: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 4: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 5: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 6: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 7: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 8: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 9: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 10: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 11: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 12: tcW=[4253, 1865, 2238, 5612] sum=13968
+  row 13: tcW=[4253, 1865, 2238, 5612] sum=13968
+table 35: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 36: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[1865, 12103]
+  row 1: tcW=[1865, 12103] sum=13968
+table 37: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[13968]
+  row 1: tcW=[13968] sum=13968
+table 38: tblW=dxa:13968 tblInd=dxa:140 grid_sum=13968 grid=[3492, 3492, 3492, 3492]
+  row 1: tcW=[3492, 3492, 3492, 3492] sum=13968
+OK: all tables have matching tblW, tblInd, tblGrid, and tcW
